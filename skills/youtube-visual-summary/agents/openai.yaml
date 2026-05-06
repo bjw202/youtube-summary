@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Visual Summary"
+  short_description: "Caption-first visual YouTube summaries."
+  default_prompt: "Summarize this YouTube video visually from captions and matching frames."
